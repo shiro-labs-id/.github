@@ -1,12 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
+  <img src="logo.svg" alt="Shiro Labs" width="320">
+</picture>
 
-**Here are some ideas to get you started:**
+**Produk dan layanan digital.**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+[shirolabs.my.id](https://shirolabs.my.id)
+
+</div>
+
+## Tentang
+
+Shiro Labs adalah usaha yang membangun produk dan layanan digital. Layanan dikembangkan bertahap, dimulai dari kebutuhan yang paling dekat dengan pengguna kami.
+
+## Produk dan layanan
+
+- **Hosting tugas akhir mahasiswa** (tahap pilot): subdomain dan HTTPS otomatis, database siap pakai, dan pendampingan deploy sampai demo sidang.
+
+<!-- Tambahkan produk atau layanan lain di sini, satu baris per item. -->
+
+## Kontak
+
+Informasi lengkap ada di [shirolabs.my.id](https://shirolabs.my.id).
